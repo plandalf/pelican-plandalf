@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pelican-plandalf"
+version = "1.0.0"
+description = "Buy buttons, inline Checkouts and Deadline timers for Pelican"
+authors = [{name = "Mitchell Flindell", email = "hello@plandalf.com"}]
+requires-python = ">=3.11"
+dependencies = ["pelican>=4.12,<5"]
+readme = "README.md"
+license = "MIT"
+keywords = ["pelican", "plugin", "plandalf"]
+classifiers = ["Framework :: Pelican :: Plugins"]
+
+[project.urls]
+Homepage = "https://github.com/plandalf/pelican-plandalf"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pelican"]
+
+[tool.hatch.build.targets.sdist]
+include = ["pelican", "CHANGELOG.md", "logo.png"]
